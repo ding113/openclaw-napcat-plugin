@@ -1,0 +1,7 @@
+{
+  "id": "napcat",
+  "name": "NapCat QQ",
+  "description": "OpenClaw NapCat QQ channel plugin",
+  "version": "0.1.0",
+  "channels": ["napcat"]
+}

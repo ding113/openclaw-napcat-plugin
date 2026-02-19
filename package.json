@@ -1,0 +1,32 @@
+{
+  "name": "@openclaw/napcat",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenClaw NapCat QQ channel plugin",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src",
+    "index.ts",
+    "openclaw.plugin.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.2.13"
+  },
+  "dependencies": {
+    "ws": "8.18.0",
+    "zod": "3.24.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/ws": "8.5.0",
+    "@types/node": "22.0.0",
+    "vitest": "3.0.0",
+    "tsx": "4.19.0"
+  }
+}
